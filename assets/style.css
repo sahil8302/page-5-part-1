@@ -1,0 +1,201 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+.min-100vh{
+    min-height: 100vh;
+}
+
+.items-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.row{
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+
+.text-info{
+    display: flex;
+    flex-direction: column;
+    width: 507px;
+    height: 246px;
+    justify-content: space-between;
+}
+
+.content{
+    display: flex;
+}
+
+.col-6{
+    display: flex;
+    width: 50%;
+    padding-left: 12px;
+    padding-right: 12px;
+    column-gap: 50px;
+}
+
+.double-card{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 50px;
+}
+
+.single-card{
+    display: flex;
+    width: 50%;
+    align-items: center;
+}
+
+.card-1,.card-2,.card-3{
+    display: flex;
+    flex-direction: column;
+    width: 237px;
+    height: 292px;
+    justify-content: space-between;
+    padding-top: 24px;
+    padding-left: 24px;
+    padding-bottom: 24px;
+    box-sizing: border-box;
+    box-shadow: 0px 13px 19px 0px #00000012;
+    
+}
+
+h1{
+  font-family: Montserrat;
+font-weight: 700;
+font-size: 40px;
+line-height: 50px;
+letter-spacing: 0.2px;
+color: #252B42;
+
+}
+h6{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0.2px;
+color: #FC724D;
+}
+
+p{
+    font-family: Montserrat;
+font-weight: 400;
+font-size: 14px;
+color: #737373;
+line-height: 20px;
+letter-spacing: 0.2px;
+
+}
+
+h5{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0.1px;
+color: #252B42;
+}
+
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 90%;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .col-6 {
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+        flex-direction: column;
+        column-gap: 0;
+        row-gap: 40px;
+    }
+    .text-info {
+        width: 100%;
+        height: auto;
+        align-items: center;
+        text-align: center;
+    }
+    .double-card {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        row-gap: 0;
+        column-gap: 20px;
+        flex-wrap: wrap;
+    }
+    .single-card {
+        width: 100%;
+        justify-content: center;
+        margin-top: 40px;
+    }
+    .card-1, .card-2, .card-3 {
+        width: 45%;
+        height: auto;
+        padding: 16px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .row {
+        flex-direction: column;
+        align-items: center;
+        row-gap: 30px;
+    }
+    .text-info {
+        width: 100%;
+        height: auto;
+        padding: 0 12px;
+    }
+    .double-card {
+        flex-direction: column;
+        width: 100%;
+        row-gap: 30px;
+        column-gap: 0;
+    }
+    .single-card {
+        width: 100%;
+        margin-top: 20px;
+        justify-content: center;
+    }
+    .card-1, .card-2, .card-3 {
+        width: 100%;
+        height: auto;
+        padding: 16px;
+    }
+   
+}
+
+
+
